@@ -346,6 +346,7 @@ export const projects: Project[] = [
       "Next.js",
       "Tailwind CSS",
       "Resend",
+      
     ],
     description:
       "A modern business website for Ganga Amrit showcasing the company's products, services, and brand with a fast, responsive, and SEO-friendly user experience.",
