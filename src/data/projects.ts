@@ -346,12 +346,12 @@ export const projects: Project[] = [
       "Next.js",
       "Tailwind CSS",
       "Resend",
-      
+
     ],
     description:
       "A modern business website for Ganga Amrit showcasing the company's products, services, and brand with a fast, responsive, and SEO-friendly user experience.",
 
-    cloudinaryId: "v1783761980/gangaamrit.png",
+    cloudinaryId: "/images/projects/ganga-amrit.png",
 
     overview:
       "Ganga Amrit is a professionally designed corporate website that strengthens the company's digital presence by presenting its products, company information, and customer contact channels in an attractive and easy-to-navigate interface.",
