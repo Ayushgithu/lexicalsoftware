@@ -6,6 +6,7 @@ import QuoteCalculator from "@/components/sections/QuoteCalculator";
 import Reveal from "@/components/shared/Reveal";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/services" },
   title: "Services & Pricing | Website & App Development",
   description:
     "Website development, mobile app development, web applications, e-commerce stores and maintenance — transparent pricing. Based in India, serving clients nationwide.",

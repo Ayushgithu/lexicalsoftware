@@ -3,6 +3,7 @@ import { Section, SectionHeading } from "@/components/ui/primitives";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy" },
   title: "Privacy Policy | Lexical Software",
   description:
     "How Lexical Software collects, uses, and protects information submitted through this website.",
@@ -14,7 +15,8 @@ export default function PrivacyPage() {
       <SectionHeading
         eyebrow="Privacy Policy"
         title="How we handle your information"
-        description={`Last updated: ${new Date().toLocaleDateString("en-US", { day: "numeric", month: "long", year: "numeric" })}`}        align="center"
+        description={`Last updated: ${new Date().toLocaleDateString("en-US", { day: "numeric", month: "long", year: "numeric" })}`}
+        align="center"
       />
 
       <div className="mx-auto mt-12 max-w-2xl space-y-8">

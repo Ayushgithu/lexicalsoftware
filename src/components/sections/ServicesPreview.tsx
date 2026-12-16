@@ -3,41 +3,71 @@ import { ArrowUpRight } from "lucide-react";
 import { Section, SectionHeading, SecondaryButton } from "@/components/ui/primitives";
 import { services } from "@/data/services";
 import { serviceIconMap } from "@/lib/icons";
+import { cn } from "@/lib/utils";
 
 export default function ServicesPreview() {
-  const featured = services;
-
   return (
-    <Section className="border-t border-line">
+    <Section>
       <SectionHeading
         eyebrow="What we build"
-        title="Engineering across the full stack"
-        description="Three focused services, each with clear deliverables and pricing &mdash; mix and match based on what your project needs."
+        title="Everything your business needs online"
+        description="Three focused services, each with clear deliverables and pricing. Mix and match based on what your project needs."
         align="center"
       />
 
-      <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {featured.slice(0,3).map((service) => {
+      <div className="mt-14 grid gap-5 lg:grid-cols-3">
+        {services.slice(0, 3).map((service, i) => {
           const Icon = serviceIconMap[service.icon];
+          const hero = i === 0;
           return (
             <Link
               key={service.slug}
               href={`/services#${service.slug}`}
-              className="group relative overflow-hidden rounded-xl border border-panel-border bg-panel p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-lexical-orange/50 hover:shadow-xl hover:shadow-blue-500/10"
+              className={cn(
+                "group relative flex min-h-[300px] flex-col justify-between overflow-hidden rounded-3xl border p-8 transition-all duration-300 hover:-translate-y-1.5",
+                hero
+                  ? "border-lexical-orange bg-lexical-orange text-onaccent"
+                  : "border-panel-border bg-panel hover:border-lexical-orange/60"
+              )}
             >
-              <div className="pointer-events-none absolute -top-10 right-0 h-32 w-32 rounded-full bg-node-glow opacity-70" />
               <div className="flex items-start justify-between">
-                <span className="flex h-11 w-11 items-center justify-center rounded-lg border border-panel-border bg-base text-lexical-orange transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
+                <span
+                  className={cn(
+                    "flex h-12 w-12 items-center justify-center rounded-full transition-transform duration-300 group-hover:rotate-6 group-hover:scale-110",
+                    hero ? "bg-base text-lexical-orange" : "bg-lexical-orange/10 text-lexical-orange"
+                  )}
+                >
                   <Icon className="h-5 w-5" />
                 </span>
-                <ArrowUpRight className="h-4 w-4 text-ink-dim transition-all duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-lexical-orange" />
+                <span
+                  className={cn(
+                    "font-mono text-sm font-600",
+                    hero ? "text-onaccent/70" : "text-ink-dim"
+                  )}
+                >
+                  0{i + 1}
+                </span>
               </div>
-              <h3 className="mt-5 font-display text-lg font-600 text-ink">
-                {service.name}
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-                {service.shortDescription}
-              </p>
+              <div>
+                <h3 className="font-display text-2xl font-700">{service.name}</h3>
+                <p
+                  className={cn(
+                    "mt-3 text-sm leading-relaxed",
+                    hero ? "text-onaccent/80" : "text-ink-muted"
+                  )}
+                >
+                  {service.shortDescription}
+                </p>
+                <span
+                  className={cn(
+                    "mt-5 inline-flex items-center gap-1.5 font-display text-sm font-700",
+                    hero ? "text-onaccent" : "text-lexical-orange"
+                  )}
+                >
+                  Learn more
+                  <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                </span>
+              </div>
             </Link>
           );
         })}

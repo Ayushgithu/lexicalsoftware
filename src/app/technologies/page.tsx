@@ -6,6 +6,7 @@ import Reveal from "@/components/shared/Reveal";
 import { techCategories } from "@/data/techstack";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/technologies" },
   title: "Technologies We Work With | Lexical Software",
   description:
     "The frontend, backend, mobile, data, and infrastructure technologies Lexical Software uses to design, build, and ship production software.",
@@ -16,14 +17,13 @@ export default function TechnologiesPage() {
 
   return (
     <>
-      {/* Glowing hero */}
+      {/* Hero */}
       <Section className="relative overflow-hidden bg-grid">
         <div className="glow-blob animate-drift -top-24 left-[8%] h-[360px] w-[360px] bg-blue-100/50" />
         <div
           className="glow-blob animate-drift -top-16 right-[6%] h-[320px] w-[320px] bg-indigo-100/40"
           style={{ animationDelay: "1.5s" }}
         />
-
         <div className="relative mx-auto max-w-3xl text-center">
           <span className="inline-flex items-center rounded-full border border-lexical-orange/30 bg-lexical-orange/10 px-4 py-1.5 font-mono text-xs font-600 uppercase tracking-[0.2em] text-lexical-orange">
             Our Toolkit

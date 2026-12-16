@@ -63,6 +63,7 @@ const journey = [
 ];
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/about" },
   title: "About Us | Web & App Development Studio",
   description:
     "Lexical Software is a web and app development studio based in Gurugram, India. We build websites, mobile apps, and web applications for startups and businesses across India.",

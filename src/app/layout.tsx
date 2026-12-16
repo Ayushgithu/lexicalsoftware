@@ -99,9 +99,6 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  alternates: {
-    canonical: "https://lexicalsoftware.in",
-  },
   verification: {
     google: "VJ6WZOTBC39xZiZGHbJTVjxEsy1XBI2bniFUze_HIzQ",
   },

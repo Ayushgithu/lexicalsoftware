@@ -10,6 +10,7 @@ const config: Config = {
     extend: {
       colors: {
         base: "rgb(var(--color-base) / <alpha-value>)",
+        onaccent: "rgb(255 255 255 / <alpha-value>)",
         panel: "rgb(var(--color-panel) / <alpha-value>)",
         "panel-border": "rgb(var(--color-panel-border) / <alpha-value>)",
         line: "rgb(var(--color-line) / <alpha-value>)",
@@ -30,7 +31,7 @@ const config: Config = {
         },
       },
       fontFamily: {
-        display: ["var(--font-inter)", "system-ui", "sans-serif"],
+        display: ["var(--font-space-grotesk)", "system-ui", "sans-serif"],
         body: ["var(--font-inter)", "system-ui", "sans-serif"],
         mono: ["var(--font-jetbrains-mono)", "ui-monospace", "monospace"],
       },
@@ -51,6 +52,9 @@ const config: Config = {
         "float": "float 6s ease-in-out infinite",
         "pulse-ring": "pulse-ring 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite",
         "fade-up": "fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both",
+        marquee: "marquee 38s linear infinite",
+        "word-rise": "word-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) both",
+        "float-slow": "float 7s ease-in-out infinite",
       },
       keyframes: {
         dash: {
@@ -64,6 +68,14 @@ const config: Config = {
           "0%": { transform: "scale(0.95)", opacity: "0.8" },
           "50%": { transform: "scale(1.1)", opacity: "0.4" },
           "100%": { transform: "scale(1.3)", opacity: "0" },
+        },
+        "word-rise": {
+          from: { transform: "translateY(110%)" },
+          to: { transform: "translateY(0)" },
+        },
+        marquee: {
+          from: { transform: "translateX(0)" },
+          to: { transform: "translateX(-50%)" },
         },
         "fade-up": {
           from: { opacity: "0", transform: "translateY(16px)" },

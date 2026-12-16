@@ -12,7 +12,7 @@ export function Eyebrow({
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-2 rounded-full border border-lexical-orange/30 bg-lexical-orange/10 px-4 py-1.5 font-mono text-xs font-500 uppercase tracking-[0.2em] text-lexical-orange",
+        "inline-flex items-center gap-2 rounded-full border border-lexical-orange/30 bg-lexical-orange/10 px-4 py-1.5 font-mono text-xs font-500 uppercase tracking-[0.18em] text-lexical-orange",
         className
       )}
     >
@@ -84,7 +84,7 @@ export function PrimaryButton({
     <Link
       href={href}
       className={cn(
-        "shimmer-sweep group inline-flex items-center gap-2 rounded-md bg-lexical-gradient px-6 py-3 font-display text-sm font-600 text-base shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/30 active:scale-[0.98]",
+        "group inline-flex items-center gap-2 rounded-full bg-lexical-gradient px-7 py-3.5 font-display text-sm font-700 text-onaccent shadow-lg shadow-blue-500/20 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-blue-500/30 active:scale-[0.98]",
         className
       )}
     >
@@ -107,7 +107,7 @@ export function SecondaryButton({
     <Link
       href={href}
       className={cn(
-        "inline-flex items-center gap-2 rounded-md border border-panel-border bg-panel px-6 py-3 font-display text-sm font-600 text-ink transition-all duration-300 hover:-translate-y-0.5 hover:border-lexical-orange hover:text-lexical-orange hover:shadow-md",
+        "inline-flex items-center gap-2 rounded-full border border-panel-border bg-panel px-7 py-3.5 font-display text-sm font-600 text-ink transition-all duration-300 hover:-translate-y-0.5 hover:border-lexical-orange hover:text-lexical-orange",
         className
       )}
     >

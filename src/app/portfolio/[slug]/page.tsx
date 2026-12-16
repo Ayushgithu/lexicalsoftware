@@ -30,6 +30,7 @@ export async function generateMetadata({
   return {
     title: `${project.name} | Lexical Software Portfolio`,
     description: project.description,
+    alternates: { canonical: `/portfolio/${project.slug}` },
   };
 }
 
@@ -103,7 +104,7 @@ export default async function ProjectDetailsPage({
                   href={project.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-md border border-lexical-orange px-5 py-2.5 font-display text-sm font-600 text-lexical-orange transition-all hover:-translate-y-0.5 hover:bg-lexical-orange hover:text-white"
+                  className="inline-flex items-center gap-2 rounded-md border border-lexical-orange px-5 py-2.5 font-display text-sm font-600 text-lexical-orange transition-all hover:-translate-y-0.5 hover:bg-lexical-orange hover:text-onaccent"
                 >
                   Visit Live Site
                   <ExternalLink className="h-4 w-4" />
@@ -111,7 +112,7 @@ export default async function ProjectDetailsPage({
               )}
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 rounded-md bg-lexical-gradient px-5 py-2.5 font-display text-sm font-600 text-base transition-transform hover:-translate-y-0.5"
+                className="inline-flex items-center gap-2 rounded-md bg-lexical-gradient px-5 py-2.5 font-display text-sm font-600 text-onaccent transition-transform hover:-translate-y-0.5"
               >
                 Discuss a Similar Project
                 <ArrowRight className="h-4 w-4" />

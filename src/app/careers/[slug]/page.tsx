@@ -22,6 +22,7 @@ export async function generateMetadata({
   return {
     title: `${job.title} | Careers at Lexical Software`,
     description: job.summary,
+    alternates: { canonical: `/careers/${job.slug}` },
   };
 }
 

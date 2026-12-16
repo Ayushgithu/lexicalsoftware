@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Hero from "@/components/sections/Hero";
-import AboutPreview from "@/components/sections/AboutPreview";
+import LiveWorkStrip from "@/components/sections/LiveWorkStrip";
+import ProductsShowcase from "@/components/sections/ProductsShowcase";
+import TechStrip from "@/components/sections/TechStrip";
 import ServicesPreview from "@/components/sections/ServicesPreview";
 import HowWeWork from "@/components/sections/HowWeWork";
 import FeaturedProjects from "@/components/sections/FeaturedProjects";
 import TeamPreview from "@/components/sections/TeamPreview";
 import ClientTestimonials from "@/components/sections/ClientTestimonials";
-import StatsCounter from "@/components/sections/StatsCounter";
 import CallToAction from "@/components/sections/CallToAction";
 import Reveal from "@/components/shared/Reveal";
 
@@ -43,26 +44,25 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <Reveal>
-        <StatsCounter />
-      </Reveal>
-      <Reveal>
-        <AboutPreview />
-      </Reveal>
+      <LiveWorkStrip />
       <Reveal>
         <ServicesPreview />
-      </Reveal>
-      <Reveal>
-        <HowWeWork />
       </Reveal>
       <Reveal>
         <FeaturedProjects />
       </Reveal>
       <Reveal>
-        <TeamPreview />
+        <ProductsShowcase />
       </Reveal>
       <Reveal>
+        <HowWeWork />
+      </Reveal>
+      <TechStrip />
+      <Reveal>
         <ClientTestimonials />
+      </Reveal>
+      <Reveal>
+        <TeamPreview />
       </Reveal>
       <Reveal>
         <CallToAction />

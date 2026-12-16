@@ -5,6 +5,7 @@ import TestimonialCard from "@/components/shared/TestimonialCard";
 import Reveal from "@/components/shared/Reveal";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/testimonials" },
   title: "Testimonials | Lexical Software",
   description:
     "Read what clients say about working with Lexical Software \u2014 ratings and reviews from completed projects.",

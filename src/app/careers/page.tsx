@@ -7,6 +7,7 @@ import VacancySearch from "./VacancySearch";
 import ApplicationForm from "./ApplicationForm";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/careers" },
   title: "Careers | Lexical Software",
   description:
     "Open roles and internships at Lexical Software. Don't see a fit? Send us a general application.",

@@ -6,6 +6,7 @@ import TeamCard from "@/components/shared/TeamCard";
 import Reveal from "@/components/shared/Reveal";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/team" },
   title: "Team | Lexical Software",
   description:
     "Meet the engineers at Lexical Software — full-stack coverage across Java/Spring Boot, React, MySQL, and AWS.",

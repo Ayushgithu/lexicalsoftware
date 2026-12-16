@@ -8,7 +8,7 @@ export default function TeamPreview() {
       <SectionHeading
         eyebrow="The people"
         title="Meet the team behind the work"
-        description="Four specialists covering full-stack development and design, from database to deployment."
+        description="Developers, a designer and a tester covering everything from database to deployment."
         align="center"
       />
 

@@ -8,6 +8,7 @@ import Reveal from "@/components/shared/Reveal";
 import ContactForm from "./ContactForm";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
   title: "Contact Us | Get a Free Quote",
   description:
     "Get in touch with Lexical Software for website development, app development, or any software project. Call +91 9144462693 or email us for a free consultation.",

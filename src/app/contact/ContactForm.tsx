@@ -59,7 +59,7 @@ function SubmitButton() {
     <button
       type="submit"
       disabled={pending}
-      className="inline-flex w-full items-center justify-center rounded-md bg-lexical-gradient px-6 py-3 font-display text-sm font-600 text-base transition-opacity disabled:opacity-60 sm:w-auto"
+      className="inline-flex w-full items-center justify-center rounded-md bg-lexical-gradient px-6 py-3 font-display text-sm font-600 text-onaccent transition-opacity disabled:opacity-60 sm:w-auto"
     >
       {pending ? "Sending..." : "Send Message"}
     </button>
@@ -78,7 +78,7 @@ function StepIndicator({ currentStep }: { currentStep: number }) {
                 currentStep > step.id
                   ? "border-lexical-orange bg-lexical-orange/10 text-lexical-orange"
                   : currentStep === step.id
-                  ? "border-lexical-orange bg-lexical-orange text-base"
+                  ? "border-lexical-orange bg-lexical-orange text-onaccent"
                   : "border-panel-border text-ink-dim"
               )}
             >
@@ -454,7 +454,7 @@ export default function ContactForm() {
             type="button"
             disabled={!canGoNext}
             onClick={() => setStep((s) => s + 1)}
-            className="inline-flex items-center gap-2 rounded-md bg-lexical-gradient px-6 py-2.5 font-display text-sm font-600 text-base transition-opacity disabled:opacity-50"
+            className="inline-flex items-center gap-2 rounded-md bg-lexical-gradient px-6 py-2.5 font-display text-sm font-600 text-onaccent transition-opacity disabled:opacity-50"
           >
             Next
             <ArrowRight className="h-4 w-4" />

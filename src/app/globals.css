@@ -250,3 +250,14 @@ select:focus-visible {
   0% { opacity: 0; transform: scale(0.6) translateY(8px); }
   100% { opacity: 1; transform: scale(1) translateY(0); }
 }
+
+/* Fade the edges of horizontally scrolling strips */
+.mask-fade-x {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+
+/* Pause marquees on hover */
+.marquee-pause:hover .animate-marquee {
+  animation-play-state: paused;
+}

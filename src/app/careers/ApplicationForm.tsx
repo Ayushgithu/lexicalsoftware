@@ -20,7 +20,7 @@ function SubmitButton() {
     <button
       type="submit"
       disabled={pending}
-      className="inline-flex w-full items-center justify-center rounded-md bg-lexical-gradient px-6 py-3 font-display text-sm font-600 text-base transition-opacity disabled:opacity-60 sm:w-auto"
+      className="inline-flex w-full items-center justify-center rounded-md bg-lexical-gradient px-6 py-3 font-display text-sm font-600 text-onaccent transition-opacity disabled:opacity-60 sm:w-auto"
     >
       {pending ? "Sending..." : "Submit Application"}
     </button>

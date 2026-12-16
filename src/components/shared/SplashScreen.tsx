@@ -14,8 +14,8 @@ export default function SplashScreen() {
     }
     sessionStorage.setItem("splashShown", "true");
 
-    const fadeTimer = setTimeout(() => setFadeOut(true), 1800);
-    const removeTimer = setTimeout(() => setVisible(false), 2400);
+    const fadeTimer = setTimeout(() => setFadeOut(true), 600);
+    const removeTimer = setTimeout(() => setVisible(false), 1000);
 
     return () => {
       clearTimeout(fadeTimer);
